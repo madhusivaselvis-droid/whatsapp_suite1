@@ -13,6 +13,7 @@ import * as checker from './checker.js';
 import { getSessionUser, cleanupExpiredAuth, registerAuthRoutes, registerUserRoutes } from './auth.js';
 
 const PORT = Number(process.env.PORT || 3000);
+const HOST = process.env.HOST || '0.0.0.0';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const now = () => Date.now();
@@ -303,6 +304,7 @@ setDemoHook((payload) => {
 
 // ---------- App ----------
 const app = express();
+app.set('trust proxy', 1);
 app.use(express.json({ limit: '25mb', verify: (req, res, buf) => { req.rawBody = buf; } }));
 app.use(express.urlencoded({ extended: false }));
 
@@ -831,6 +833,6 @@ await checker.applyMode();
 
 const demoStartup = await isDemo();
 const checkerModeStartup = (await getSettings()).checkerMode;
-app.listen(PORT, '127.0.0.1', () => {
-  console.log(`WhatsApp Marketing Suite running at http://localhost:${PORT}  (campaigns: ${demoStartup ? 'DEMO' : 'LIVE'}, number check: ${checkerModeStartup})`);
+app.listen(PORT, HOST, () => {
+  console.log(`WhatsApp Marketing Suite running at http://${HOST === '0.0.0.0' ? 'localhost' : HOST}:${PORT}  (campaigns: ${demoStartup ? 'DEMO' : 'LIVE'}, number check: ${checkerModeStartup})`);
 });
