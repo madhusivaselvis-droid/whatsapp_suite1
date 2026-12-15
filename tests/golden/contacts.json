@@ -1,0 +1,236 @@
+{
+  "total": 20,
+  "page": 1,
+  "pages": 1,
+  "rows": [
+    {
+      "phone": "919876500020",
+      "name": "Senthil",
+      "wa_status": "no",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903467012,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459200,
+      "created_at": 1796903459200
+    },
+    {
+      "phone": "919876500019",
+      "name": "Nithya",
+      "wa_status": "yes",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903466602,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459200,
+      "created_at": 1796903459200
+    },
+    {
+      "phone": "919876500018",
+      "name": "Ravi",
+      "wa_status": "yes",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903466196,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459199,
+      "created_at": 1796903459199
+    },
+    {
+      "phone": "919876500017",
+      "name": "Sangeetha",
+      "wa_status": "yes",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903465781,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459199,
+      "created_at": 1796903459199
+    },
+    {
+      "phone": "919876500016",
+      "name": "Manoj",
+      "wa_status": "yes",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903465366,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459198,
+      "created_at": 1796903459198
+    },
+    {
+      "phone": "919876500015",
+      "name": "Deepa",
+      "wa_status": "yes",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903464963,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459197,
+      "created_at": 1796903459197
+    },
+    {
+      "phone": "919876500014",
+      "name": "Prakash",
+      "wa_status": "yes",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903464538,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459196,
+      "created_at": 1796903459196
+    },
+    {
+      "phone": "919876500013",
+      "name": "Revathi",
+      "wa_status": "no",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903464146,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459195,
+      "created_at": 1796903459195
+    },
+    {
+      "phone": "919876500012",
+      "name": "Ganesh",
+      "wa_status": "yes",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903463731,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459195,
+      "created_at": 1796903459195
+    },
+    {
+      "phone": "919876500011",
+      "name": "Lakshmi",
+      "wa_status": "yes",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903463318,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459195,
+      "created_at": 1796903459195
+    },
+    {
+      "phone": "919876500010",
+      "name": "Vijay",
+      "wa_status": "yes",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903462893,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459194,
+      "created_at": 1796903459194
+    },
+    {
+      "phone": "919876500009",
+      "name": "Anitha",
+      "wa_status": "no",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903462488,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459193,
+      "created_at": 1796903459193
+    },
+    {
+      "phone": "919876500008",
+      "name": "Suresh",
+      "wa_status": "yes",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903462083,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459193,
+      "created_at": 1796903459193
+    },
+    {
+      "phone": "919876500007",
+      "name": "Meena",
+      "wa_status": "yes",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903461688,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459192,
+      "created_at": 1796903459192
+    },
+    {
+      "phone": "919876500006",
+      "name": "Karthik",
+      "wa_status": "yes",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903461262,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459192,
+      "created_at": 1796903459192
+    },
+    {
+      "phone": "919876500005",
+      "name": "Divya",
+      "wa_status": "no",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903460856,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459191,
+      "created_at": 1796903459191
+    },
+    {
+      "phone": "919876500004",
+      "name": "Rahul",
+      "wa_status": "yes",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903460429,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459191,
+      "created_at": 1796903459191
+    },
+    {
+      "phone": "919876500003",
+      "name": "Kavya",
+      "wa_status": "yes",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903460018,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459190,
+      "created_at": 1796903459190
+    },
+    {
+      "phone": "919876500002",
+      "name": "Arun",
+      "wa_status": "no",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903459626,
+      "consent": "in",
+      "consent_source": "List upload: Sample CSV seed",
+      "consent_at": 1796903459189,
+      "created_at": 1796903459189
+    },
+    {
+      "phone": "919876500001",
+      "name": "Priya",
+      "wa_status": "yes",
+      "wa_mode": "simulate",
+      "wa_checked_at": 1796903459210,
+      "consent": "out",
+      "consent_source": "Replied \"STOP\"",
+      "consent_at": 1796903482012,
+      "created_at": 1796903459187
+    }
+  ],
+  "summary": {
+    "total": 20,
+    "on_wa": 15,
+    "not_on_wa": 5,
+    "unchecked": 0,
+    "opted_in": 19,
+    "opted_out": 1,
+    "no_consent": 0
+  }
+}

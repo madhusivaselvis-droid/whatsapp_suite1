@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in · HigREV — WhatsApp Marketing Suite</title>
+<link rel="stylesheet" href="/login.css?v=5">
+</head>
+<body>
+<a href="#authMain" class="skip-link visually-hidden">Skip to sign in</a>
+<div class="auth-wrap">
+
+  <!-- ════════════════════════════════════════
+       LEFT: HigREV product showcase & demos
+  ════════════════════════════════════════ -->
+  <aside class="auth-visual" aria-label="HigREV product showcase">
+
+    <!-- ambient background grid & glowing orbs -->
+    <div class="av-bg-grid" aria-hidden="true"></div>
+    <div class="av-circle av-circle-1" aria-hidden="true"></div>
+    <div class="av-circle av-circle-2" aria-hidden="true"></div>
+    <div class="av-circle av-circle-3" aria-hidden="true"></div>
+
+    <div class="av-content">
+
+      <!-- top brand bar -->
+      <div class="av-topbar">
+        <div class="av-brand">
+          <img
+            src="/media/higrev-logo.jpg"
+            alt="HigREV — Digital Agent For Your Business"
+            class="higrev-logo-img"
+            width="132"
+            height="58"
+            decoding="async"
+          >
+        </div>
+        <div class="av-live-pill" id="avLivePill">
+          <span class="av-live-dot" aria-hidden="true"></span>
+          <span id="avLiveLabel">FEATURE SPOTLIGHT · LIVE DISPATCH</span>
+        </div>
+      </div>
+
+      <!-- social proof: active users counter -->
+      <div class="av-users-pill" id="hrUsersPill">
+        <div class="av-avatars" aria-hidden="true">
+          <span class="av-av av-av--1">R</span>
+          <span class="av-av av-av--2">P</span>
+          <span class="av-av av-av--3">A</span>
+        </div>
+        <span class="av-users-text">
+          Join <strong id="hrUserCount">1,164+</strong> Active Users &amp; Businesses
+        </span>
+        <span class="av-users-tag" id="hrUsersTag">Google Sign-Up Ready</span>
+      </div>
+
+      <!-- headline + dynamic tour subtitle -->
+      <div class="av-hero">
+        <h2 class="av-headline" id="avHeadline">Real-Time Campaign Tracking</h2>
+        <p class="av-sub" id="hrTourSub">Watch deliveries, reads &amp; link clicks as they happen.</p>
+      </div>
+
+      <!-- showcase mode switcher: interactive tour vs walkthrough/carousel videos -->
+      <div class="showcase-bar">
+        <div class="showcase-tabs" role="tablist" aria-label="Showcase views">
+          <button
+            type="button"
+            class="showcase-tab active"
+            id="showcaseTabTour"
+            role="tab"
+            aria-selected="true"
+            tabindex="0"
+            data-panel="panelTour"
+          >Interactive Tour</button>
+          <button
+            type="button"
+            class="showcase-tab"
+            id="showcaseTabWalkthrough"
+            role="tab"
+            aria-selected="false"
+            tabindex="-1"
+            data-panel="panelWalkthrough"
+            data-video="walkthrough"
+          >Walkthrough Video</button>
+          <button
+            type="button"
+            class="showcase-tab"
+            id="showcaseTabCarousel"
+            role="tab"
+            aria-selected="false"
+            tabindex="-1"
+            data-panel="panelCarousel"
+            data-video="carousel"
+          >Carousel Demo</button>
+        </div>
+        <button
+          type="button"
+          class="showcase-expand-btn"
+          id="openDemoModalBtn"
+          command="show-modal"
+          commandfor="demoDialog"
+        >
+          <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
+            <path d="M5 3.5l7.5 4.5L5 12.5V3.5z" fill="currentColor"/>
+          </svg>
+          <span>Full view</span>
+        </button>
+      </div>
+
+      <!-- ── PANEL 1: Interactive 4-step tour ── -->
+      <div class="showcase-panel" id="panelTour" role="tabpanel" aria-labelledby="showcaseTabTour">
+        <div class="hr-steps" id="hrSteps">
+          <button type="button" class="hr-step active" data-step="0">
+            <span class="hr-step-num" aria-hidden="true">1</span>
+            <span class="hr-step-label">Template</span>
+            <span class="hr-step-bar" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="hr-step" data-step="1">
+            <span class="hr-step-num" aria-hidden="true">2</span>
+            <span class="hr-step-label">Launch</span>
+            <span class="hr-step-bar" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="hr-step" data-step="2">
+            <span class="hr-step-num" aria-hidden="true">3</span>
+            <span class="hr-step-label">Carousel</span>
+            <span class="hr-step-bar" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="hr-step" data-step="3">
+            <span class="hr-step-num" aria-hidden="true">4</span>
+            <span class="hr-step-label">Analytics</span>
+            <span class="hr-step-bar" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <!-- animated product showcase window -->
+        <div class="higrev-stage" id="hrStage" aria-hidden="true">
+          <div class="hr-chrome">
+            <div class="hr-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="hr-url">
+              <svg viewBox="0 0 12 12" fill="none" width="11" height="11"><rect x="2.5" y="5.5" width="7" height="5" rx="1.2" stroke="currentColor" stroke-width="1.2"/><path d="M4 5.5V4a2 2 0 1 1 4 0v1.5" stroke="currentColor" stroke-width="1.2"/></svg>
+              <span>app.higrev.com/campaigns</span>
+            </div>
+            <div class="hr-chrome-badge" id="hrStageBadge">Workspace</div>
+          </div>
+
+          <div class="hr-viewport">
+            <!-- ▸ SCENE 0: Template Library -->
+            <div class="hr-scene active" data-scene="0">
+              <div class="hr-app-shell">
+                <div class="hr-sidebar">
+                  <div class="hr-side-item">Overview</div>
+                  <div class="hr-side-item">Campaigns</div>
+                  <div class="hr-side-item active">New campaign</div>
+                  <div class="hr-side-item">Templates</div>
+                  <div class="hr-side-item">Contacts</div>
+                  <div class="hr-side-item">Reports</div>
+                </div>
+                <div class="hr-main">
+                  <div class="hr-main-head">
+                    <span class="hr-kicker">Step 1 · Template Library</span>
+                    <span class="hr-pill-chip">Meta Approved</span>
+                  </div>
+                  <div class="hr-tpl-grid">
+                    <div class="hr-tpl-card hr-tpl-card--featured" id="hrTplFeatured">
+                      <div class="hr-tpl-thumb hr-tpl-thumb--fest">
+                        <span>FESTIVAL</span>
+                        <strong>20% OFF</strong>
+                      </div>
+                      <div class="hr-tpl-title">Festival Carousel</div>
+                      <div class="hr-tpl-meta">Product cards + CTA</div>
+                      <div class="hr-tpl-btn" id="hrUseTplBtn">Use Template</div>
+                    </div>
+                    <div class="hr-tpl-card">
+                      <div class="hr-tpl-thumb hr-tpl-thumb--new">
+                        <span>NEW</span>
+                        <strong>DROP</strong>
+                      </div>
+                      <div class="hr-tpl-title">New Arrival</div>
+                      <div class="hr-tpl-meta">Image + shop link</div>
+                      <div class="hr-tpl-btn hr-tpl-btn--muted">Use Template</div>
+                    </div>
+                    <div class="hr-tpl-card">
+                      <div class="hr-tpl-thumb hr-tpl-thumb--deal">
+                        <span>FLASH</span>
+                        <strong>DEAL</strong>
+                      </div>
+                      <div class="hr-tpl-title">Weekend Deal</div>
+                      <div class="hr-tpl-meta">Text + coupon code</div>
+                      <div class="hr-tpl-btn hr-tpl-btn--muted">Use Template</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="hr-cursor hr-cursor--s0" id="hrCursor0">
+                <svg viewBox="0 0 20 20" fill="none" width="18" height="18"><path d="M4 2.5L16 10.2L10.3 11.4L7.7 16.8L4 2.5Z" fill="#fff" stroke="#06131a" stroke-width="1.4" stroke-linejoin="round"/></svg>
+                <span class="hr-cursor-ripple"></span>
+              </div>
+            </div>
+
+            <!-- ▸ SCENE 1: Audience & Launch -->
+            <div class="hr-scene" data-scene="1">
+              <div class="hr-launch-wrap">
+                <div class="hr-launch-top">
+                  <div>
+                    <span class="hr-kicker">Step 2 · Review &amp; Launch</span>
+                    <div class="hr-launch-title">Festival Launch — Smart Opt-in Filter</div>
+                  </div>
+                  <span class="hr-file-tag">festival_customers.csv</span>
+                </div>
+
+                <div class="hr-metric-row">
+                  <div class="hr-metric-box">
+                    <span class="hr-metric-val">300</span>
+                    <span class="hr-metric-lbl">Contacts</span>
+                  </div>
+                  <div class="hr-metric-box hr-metric-box--ok">
+                    <span class="hr-metric-val">286</span>
+                    <span class="hr-metric-lbl">Eligible</span>
+                  </div>
+                  <div class="hr-metric-box hr-metric-box--skip">
+                    <span class="hr-metric-val">14</span>
+                    <span class="hr-metric-lbl">Opt-out skipped</span>
+                  </div>
+                </div>
+
+                <div class="hr-preview-strip">
+                  <div class="hr-preview-icon">🛍️</div>
+                  <div class="hr-preview-copy">
+                    <strong>Festival Carousel Offer · 3 Products</strong>
+                    <span>Rich interactive cards with Shop Now website tracking</span>
+                  </div>
+                </div>
+
+                <div class="hr-launch-actions">
+                  <div class="hr-start-btn" id="hrStartBtn">
+                    <span class="hr-start-icon">▶</span>
+                    <span id="hrStartLabel">START CAMPAIGN</span>
+                  </div>
+                  <div class="hr-launch-toast" id="hrLaunchToast">✓ Dispatched via Meta Cloud API</div>
+                </div>
+              </div>
+              <div class="hr-cursor hr-cursor--s1" id="hrCursor1">
+                <svg viewBox="0 0 20 20" fill="none" width="18" height="18"><path d="M4 2.5L16 10.2L10.3 11.4L7.7 16.8L4 2.5Z" fill="#fff" stroke="#06131a" stroke-width="1.4" stroke-linejoin="round"/></svg>
+                <span class="hr-cursor-ripple"></span>
+              </div>
+            </div>
+
+            <!-- ▸ SCENE 2: Meta Cloud API Dispatch -> Phone Delivery -->
+            <div class="hr-scene" data-scene="2">
+              <div class="hr-delivery-split">
+                <div class="hr-dispatch-col">
+                  <span class="hr-kicker">Step 3 · Meta Cloud API</span>
+                  <div class="hr-dispatch-card">
+                    <div class="hr-dispatch-top">
+                      <div class="hr-dispatch-name">Festival Launch Promo</div>
+                      <span class="hr-sending-pill">Sending: 284 / 300</span>
+                    </div>
+                    <div class="hr-dispatch-sub">Rate Limit Guard: Active (12 msgs/sec · Token-Bucket)</div>
+                    <div class="hr-signal-line">
+                      <span class="hr-signal-dot"></span>
+                    </div>
+                  </div>
+
+                  <div class="hr-status-stack">
+                    <div class="hr-status-pill hr-status-pill--del" id="hrBadgeDel">
+                      <span class="hr-status-check">✓✓</span>
+                      <div>
+                        <strong>DELIVERED · 97.8%</strong>
+                        <span>Meta Cloud API · Instant Delivery</span>
+                      </div>
+                    </div>
+                    <div class="hr-status-pill hr-status-pill--read" id="hrBadgeRead">
+                      <span class="hr-status-check hr-status-check--blue">✓✓</span>
+                      <div>
+                        <strong>READ &amp; CLICKED</strong>
+                        <span>Visit Website CTA tapped</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="hr-phone">
+                  <div class="hr-phone-notch"></div>
+                  <div class="hr-wa-head">
+                    <div class="hr-wa-av">H</div>
+                    <div class="hr-wa-title">
+                      <strong>HigREV Offers <span class="hr-verified">✓</span></strong>
+                      <span>Official Business Account</span>
+                    </div>
+                  </div>
+                  <div class="hr-wa-body">
+                    <div class="hr-wa-msg">
+                      🎉 <strong>EXCLUSIVE 20% OFF STOREWIDE!</strong> Hello Rajesh, grab festival deals with free express shipping.
+                    </div>
+
+                    <div class="hr-carousel-wrap">
+                      <div class="hr-carousel-track" id="hrCarouselTrack">
+                        <div class="hr-prod-card">
+                          <div class="hr-prod-img hr-prod-img--1">
+                            <span class="hr-prod-tag">20% OFF</span>
+                            <svg viewBox="0 0 64 36" fill="none" width="54" height="30"><path d="M8 26c4-9 11-14 18-14 5 0 8 4 13 6 5 2 12 2 17 4 2 .7 3 2.5 2 4.5-.8 1.6-2.8 2.5-5.5 2.5H12c-3 0-5-1.2-4-3Z" fill="#fff" opacity=".92"/><path d="M18 17l7 4M23 14l6 4" stroke="#0f766e" stroke-width="2" stroke-linecap="round"/></svg>
+                          </div>
+                          <div class="hr-prod-info">
+                            <div class="hr-prod-name">Apex Runner Sneakers</div>
+                            <div class="hr-prod-price">$129 <del>$159</del></div>
+                            <div class="hr-prod-cta">Visit Website →</div>
+                          </div>
+                        </div>
+
+                        <div class="hr-prod-card">
+                          <div class="hr-prod-img hr-prod-img--2">
+                            <span class="hr-prod-tag">NEW</span>
+                            <svg viewBox="0 0 48 48" fill="none" width="38" height="38"><rect x="15" y="4" width="18" height="8" rx="2" fill="rgba(255,255,255,.65)"/><rect x="15" y="36" width="18" height="8" rx="2" fill="rgba(255,255,255,.65)"/><rect x="10" y="10" width="28" height="28" rx="7" fill="#0f172a" stroke="#fff" stroke-width="2"/><circle cx="24" cy="24" r="7" stroke="#3ED598" stroke-width="2"/></svg>
+                          </div>
+                          <div class="hr-prod-info">
+                            <div class="hr-prod-name">Nova Smartwatch V2</div>
+                            <div class="hr-prod-price">$199 <del>$249</del></div>
+                            <div class="hr-prod-cta">Visit Website →</div>
+                          </div>
+                        </div>
+
+                        <div class="hr-prod-card">
+                          <div class="hr-prod-img hr-prod-img--3">
+                            <span class="hr-prod-tag">STOREWIDE</span>
+                            <svg viewBox="0 0 48 48" fill="none" width="38" height="38"><path d="M12 26a12 12 0 0 1 24 0" stroke="#fff" stroke-width="3" stroke-linecap="round"/><rect x="9" y="24" width="7" height="12" rx="3.5" fill="#3ED598"/><rect x="32" y="24" width="7" height="12" rx="3.5" fill="#3ED598"/></svg>
+                          </div>
+                          <div class="hr-prod-info">
+                            <div class="hr-prod-name">AeroSound Earbuds</div>
+                            <div class="hr-prod-price">$79 <del>$99</del></div>
+                            <div class="hr-prod-cta hr-prod-cta--tap">🔗 Visit Website</div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="hr-wa-ticks">
+                      <span>11:24 AM</span>
+                      <span class="hr-blue-ticks" id="hrWaTicks">✓✓</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ▸ SCENE 3: Live Analytics -->
+            <div class="hr-scene" data-scene="3">
+              <div class="hr-analytics-wrap">
+                <div class="hr-analytics-head">
+                  <div>
+                    <span class="hr-kicker">Step 4 · Live Dispatch Engine</span>
+                    <div class="hr-launch-title">Festival Launch Promo</div>
+                    <div class="hr-sending-sub">Sending: <strong id="hrStatSending">0</strong> / 300 Contacts · Token-Bucket</div>
+                  </div>
+                  <div class="hr-ring-box">
+                    <svg class="hr-ring-svg" viewBox="0 0 56 56" width="52" height="52">
+                      <circle class="hr-ring-bg" cx="28" cy="28" r="22" stroke-width="5" fill="none"/>
+                      <circle class="hr-ring-fg" id="hrRingFg" cx="28" cy="28" r="22" stroke-width="5" fill="none" stroke-linecap="round"/>
+                    </svg>
+                    <div class="hr-ring-text">
+                      <strong id="hrRingPct">0%</strong>
+                      <span>COMPLETE</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="hr-kpi-grid">
+                  <div class="hr-kpi">
+                    <span class="hr-kpi-n" id="hrStatSent">0</span>
+                    <span class="hr-kpi-l">Sent</span>
+                  </div>
+                  <div class="hr-kpi">
+                    <span class="hr-kpi-n hr-kpi-n--green" id="hrStatDel">0</span>
+                    <span class="hr-kpi-l">Delivered · 97.8%</span>
+                  </div>
+                  <div class="hr-kpi">
+                    <span class="hr-kpi-n hr-kpi-n--blue" id="hrStatRead">0</span>
+                    <span class="hr-kpi-l">Read · 76.1%</span>
+                  </div>
+                  <div class="hr-kpi">
+                    <span class="hr-kpi-n hr-kpi-n--amber" id="hrStatClicks">0</span>
+                    <span class="hr-kpi-l">Link Clicks</span>
+                  </div>
+                </div>
+
+                <div class="hr-feed" id="hrFeed">
+                  <div class="hr-feed-head">
+                    <span>RECIPIENT</span><span>STATUS</span><span>EVENT</span><span>TIME</span>
+                  </div>
+                  <div class="hr-feed-row" data-row="0">
+                    <span>+91 98765 43210</span>
+                    <span><em class="hr-tag hr-tag--del">Delivered</em></span>
+                    <span>Message delivered</span>
+                    <span>11:24 AM</span>
+                  </div>
+                  <div class="hr-feed-row" data-row="1">
+                    <span>+91 94432 10987</span>
+                    <span><em class="hr-tag hr-tag--read">Read</em></span>
+                    <span>Offer opened</span>
+                    <span>11:24 AM</span>
+                  </div>
+                  <div class="hr-feed-row" data-row="2">
+                    <span>+91 91234 56789</span>
+                    <span><em class="hr-tag hr-tag--click">Clicked CTA</em></span>
+                    <span>Visit Website tapped</span>
+                    <span>11:25 AM</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- /hr-viewport -->
+        </div><!-- /higrev-stage -->
+      </div><!-- /panelTour -->
+
+      <!-- ── PANEL 2: Product Walkthrough Video ── -->
+      <div class="showcase-panel" id="panelWalkthrough" role="tabpanel" aria-labelledby="showcaseTabWalkthrough" hidden>
+        <div class="video-stage">
+          <video
+            id="walkthroughVideo"
+            class="showcase-video"
+            controls
+            playsinline
+            preload="none"
+            poster="/media/higrev-logo.jpg"
+            aria-describedby="walkthroughDesc"
+          >
+            <source src="/media/demo-walkthrough.mp4" type="video/mp4">
+            Your browser does not support embedded video playback.
+          </video>
+          <details class="demo-transcript">
+            <summary>Walkthrough overview &amp; text description</summary>
+            <p id="walkthroughDesc">Product walkthrough demonstrating template selection, CSV contact upload with automatic opt-in and WhatsApp verification filtering, campaign launch, and live delivery/read/click reporting.</p>
+          </details>
+        </div>
+      </div>
+
+      <!-- ── PANEL 3: Carousel Demo Video ── -->
+      <div class="showcase-panel" id="panelCarousel" role="tabpanel" aria-labelledby="showcaseTabCarousel" hidden>
+        <div class="video-stage">
+          <video
+            id="carouselVideo"
+            class="showcase-video"
+            controls
+            playsinline
+            preload="none"
+            poster="/media/higrev-logo.jpg"
+            aria-describedby="carouselDesc"
+          >
+            <source src="/media/demo-carousel.mp4" type="video/mp4">
+            Your browser does not support embedded video playback.
+          </video>
+          <details class="demo-transcript">
+            <summary>Carousel demo overview &amp; text description</summary>
+            <p id="carouselDesc">Visual demonstration of creating and sending multi-card WhatsApp carousel templates with product images, pricing variables, and tracked website call-to-action buttons.</p>
+          </details>
+        </div>
+      </div>
+
+      <!-- bottom feature highlights -->
+      <div class="hr-footer-pills">
+        <div class="hr-foot-pill">
+          <span class="hr-foot-dot hr-foot-dot--green" aria-hidden="true"></span>
+          Safe Token-Bucket Pacing
+        </div>
+        <div class="hr-foot-pill">
+          <span class="hr-foot-dot hr-foot-dot--blue" aria-hidden="true"></span>
+          Zero Duplicate Risk
+        </div>
+        <div class="hr-foot-pill">
+          <span class="hr-foot-dot hr-foot-dot--amber" aria-hidden="true"></span>
+          Instant Reports
+        </div>
+      </div>
+
+    </div><!-- /av-content -->
+  </aside>
+
+  <!-- ════════════════════════════════════════
+       RIGHT: form panel
+  ════════════════════════════════════════ -->
+  <main id="authMain" class="auth-form" tabindex="-1">
+    <div class="af-inner">
+
+      <!-- brand: mobile only -->
+      <div class="af-mobile-brand">
+        <div class="af-mobile-brand-left">
+          <img src="/media/higrev-logo.jpg" alt="HigREV" class="af-mobile-logo" width="44" height="24" decoding="async">
+          <span>WhatsApp Marketing Suite</span>
+        </div>
+        <button type="button" class="af-demo-chip" id="mobileWatchDemoBtn" command="show-modal" commandfor="demoDialog">
+          ▶ Demo
+        </button>
+      </div>
+
+      <!-- page welcome -->
+      <div class="af-welcome">
+        <h1 id="welcomeTitle">Welcome back</h1>
+        <p id="welcomeSub">Sign in to your campaign dashboard</p>
+      </div>
+
+      <!-- ── step: email + tabs ── -->
+      <div id="stepStart">
+        <div class="tabs" role="tablist" aria-label="Authentication mode">
+          <button type="button" id="tabLogin" class="tab active" data-mode="login" role="tab" aria-selected="true" tabindex="0">Sign in</button>
+          <button type="button" id="tabRegister" class="tab" data-mode="register" role="tab" aria-selected="false" tabindex="-1">Create account</button>
+        </div>
+        <p id="firstNote" class="note hidden" hidden>No accounts yet. The account you create now becomes the <b>admin</b>.</p>
+
+        <div id="googleBox" class="hidden" hidden>
+          <div id="googleBtn"></div>
+          <button type="button" id="googleFallbackBtn" class="af-google-btn hidden" hidden>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5c-.3 1.5-1.1 2.8-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8z"/>
+              <path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-3l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.8-5H1.2v3.1C3.2 21.3 7.3 24 12 24z"/>
+              <path fill="#FBBC05" d="M5.2 14.2c-.2-.7-.4-1.5-.4-2.2s.2-1.5.4-2.2V6.7H1.2C.4 8.3 0 10.1 0 12s.4 3.7 1.2 5.3l4-3.1z"/>
+              <path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4C17.9 1.2 15.2 0 12 0 7.3 0 3.2 2.7 1.2 6.7l4 3.1c1-2.9 3.7-5 6.8-5z"/>
+            </svg>
+            <span id="googleFallbackText">Sign up with Google</span>
+          </button>
+          <div class="or"><span id="googleOrText">or use your email</span></div>
+        </div>
+
+        <form id="emailForm" class="af-form" action="/api/auth/otp/request" method="post" aria-labelledby="welcomeTitle" novalidate>
+          <div id="nameRow" class="af-field hidden" hidden>
+            <label for="name">Your name</label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              maxlength="255"
+              autocomplete="name"
+              enterkeyhint="next"
+              placeholder="e.g. Priya Sharma"
+              data-error="nameError"
+              aria-invalid="false"
+            >
+            <div id="nameError" class="field-error">
+              <span role="img" aria-label="Error">!</span> Enter your name.
+            </div>
+          </div>
+
+          <div class="af-field">
+            <label for="email">Email address</label>
+            <span id="emailHint" class="field-hint">We'll email you a 6-digit verification code.</span>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              required
+              autocomplete="email"
+              spellcheck="false"
+              autocapitalize="none"
+              autocorrect="off"
+              enterkeyhint="send"
+              placeholder="you@company.com"
+              aria-describedby="emailHint"
+              data-error="emailError"
+              aria-invalid="false"
+            >
+            <div id="emailError" class="field-error">
+              <span role="img" aria-label="Error">!</span> Enter an email address in the format you@company.com.
+            </div>
+          </div>
+
+          <button type="submit" class="af-btn" id="sendBtn">Send code</button>
+        </form>
+      </div>
+
+      <!-- ── step: enter OTP ── -->
+      <div id="stepCode" class="hidden" hidden>
+        <h2 id="codeStepTitle" class="af-step-title" tabindex="-1">Check your email</h2>
+        <p class="af-step-desc">We sent a 6-digit code to <strong id="sentTo"></strong>. It expires in&nbsp;10&nbsp;minutes.</p>
+        <p id="consoleNote" class="note hidden" hidden>Email sending is not set up yet — the code appears in the window where the app is running (<code>npm&nbsp;start</code> / <code>pm2&nbsp;logs</code>).</p>
+        <form id="codeForm" class="af-form" action="/api/auth/otp/verify" method="post" aria-labelledby="codeStepTitle" novalidate>
+          <div class="af-field">
+            <label for="code">Verification code</label>
+            <span id="codeHint" class="field-hint">Enter the 6-digit numeric code.</span>
+            <input
+              id="code"
+              name="code"
+              type="text"
+              required
+              inputmode="numeric"
+              autocomplete="one-time-code"
+              maxlength="6"
+              pattern="\d{6}"
+              spellcheck="false"
+              autocorrect="off"
+              enterkeyhint="done"
+              placeholder="123456"
+              class="code"
+              aria-describedby="codeHint"
+              data-error="codeError"
+              aria-invalid="false"
+            >
+            <div id="codeError" class="field-error">
+              <span role="img" aria-label="Error">!</span> Enter the 6-digit code.
+            </div>
+          </div>
+          <button type="submit" class="af-btn" id="verifyBtn">Continue</button>
+        </form>
+        <div class="af-links">
+          <button type="button" class="link" id="resendBtn">Send a new code</button>
+          <button type="button" class="link" id="backBtn">Use a different email</button>
+        </div>
+      </div>
+
+      <!-- ── step: pending approval ── -->
+      <div id="stepPending" class="hidden" hidden>
+        <h2 id="pendingStepTitle" class="af-step-title" tabindex="-1">Waiting for approval</h2>
+        <p class="af-step-desc">Your account is created. An admin needs to approve it before you can open the dashboard. Try signing in again once they have.</p>
+        <button type="button" class="af-btn af-btn--secondary" id="pendingBack">Back to sign in</button>
+      </div>
+
+      <p id="msg" class="msg hidden" hidden role="alert"></p>
+
+    </div><!-- /af-inner -->
+  </main>
+
+</div><!-- /auth-wrap -->
+
+<!-- Native modal dialog for fullscreen/large video walkthrough & carousel demo -->
+<dialog id="demoDialog" class="demo-dialog" closedby="any" aria-labelledby="demoDialogTitle">
+  <div class="demo-dialog-head">
+    <div>
+      <h1 id="demoDialogTitle" class="demo-dialog-title">HigREV Product Demo</h1>
+      <p id="demoDialogSub" class="demo-dialog-sub">Watch the full platform walkthrough or carousel campaign flow.</p>
+    </div>
+    <button type="button" class="demo-dialog-close" id="closeDemoDialogBtn" command="close" commandfor="demoDialog" aria-label="Close video dialog">✕</button>
+  </div>
+  <div class="demo-dialog-switch" role="tablist" aria-label="Demo videos">
+    <button type="button" class="demo-dialog-tab active" id="modalTabWalkthrough" role="tab" aria-selected="true" tabindex="0" data-video-src="/media/demo-walkthrough.mp4">Product Walkthrough</button>
+    <button type="button" class="demo-dialog-tab" id="modalTabCarousel" role="tab" aria-selected="false" tabindex="-1" data-video-src="/media/demo-carousel.mp4">Carousel Campaigns</button>
+  </div>
+  <video
+    id="modalDemoVideo"
+    class="demo-dialog-video"
+    controls
+    playsinline
+    preload="metadata"
+    poster="/media/higrev-logo.jpg"
+    aria-describedby="modalDemoDesc"
+  >
+    <source src="/media/demo-walkthrough.mp4" type="video/mp4">
+    Your browser does not support embedded video playback.
+  </video>
+  <details class="demo-transcript demo-transcript--dialog">
+    <summary>Video overview &amp; transcript</summary>
+    <p id="modalDemoDesc">Product walkthrough demonstrating template selection, CSV contact upload with automatic opt-in and WhatsApp verification filtering, campaign launch, and live delivery/read/click reporting.</p>
+  </details>
+</dialog>
+
+<script src="/login.js"></script>
+<script src="/login-anim.js" defer></script>
+</body>
+</html>

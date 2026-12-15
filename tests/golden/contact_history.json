@@ -1,0 +1,20 @@
+[
+  {
+    "id": 21,
+    "phone": "919876500001",
+    "action": "out",
+    "source": "Replied \"STOP\"",
+    "campaign_id": 1,
+    "created_at": 1796903482012,
+    "campaign_name": "Golden Demo Campaign"
+  },
+  {
+    "id": 1,
+    "phone": "919876500001",
+    "action": "in",
+    "source": "List upload: Sample CSV seed",
+    "campaign_id": 1,
+    "created_at": 1796903459187,
+    "campaign_name": "Golden Demo Campaign"
+  }
+]

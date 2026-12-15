@@ -1,0 +1,96 @@
+{
+  "id": 1,
+  "name": "Golden Demo Campaign",
+  "template_name": "festive_offer",
+  "template_lang": "en",
+  "click_url": "https://example.com/offer",
+  "send_rate": 50,
+  "require_verified": 1,
+  "require_optin": 1,
+  "status": "finished",
+  "info": null,
+  "last_error": null,
+  "demo": 1,
+  "created_at": 1796903459185,
+  "started_at": 1796903459218,
+  "finished_at": 1796903467736,
+  "template": {
+    "name": "festive_offer",
+    "language": "en",
+    "category": "MARKETING",
+    "parameter_format": "POSITIONAL",
+    "components": [
+      {
+        "type": "HEADER",
+        "format": "IMAGE"
+      },
+      {
+        "type": "BODY",
+        "text": "Hi {{1}}, our festive sale is live! 🎉\nGet *{{2}} off* on all services until {{3}}."
+      },
+      {
+        "type": "FOOTER",
+        "text": "Reply STOP to unsubscribe"
+      },
+      {
+        "type": "BUTTONS",
+        "buttons": [
+          {
+            "type": "URL",
+            "text": "View offer",
+            "url": "https://example.com/r/{{1}}"
+          },
+          {
+            "type": "QUICK_REPLY",
+            "text": "Interested"
+          }
+        ]
+      }
+    ],
+    "kind": "image",
+    "exampleUploads": {}
+  },
+  "mapping": {
+    "header:media": {
+      "type": "text",
+      "value": "https://example.com/banner.jpg"
+    },
+    "body:1": {
+      "type": "column",
+      "value": "name"
+    },
+    "body:2": {
+      "type": "column",
+      "value": "discount"
+    },
+    "body:3": {
+      "type": "column",
+      "value": "valid_till"
+    },
+    "button:0": {
+      "type": "track"
+    }
+  },
+  "counts": {
+    "total": 20,
+    "sent": 15,
+    "delivered": 15,
+    "read": 15,
+    "failed": 0,
+    "queued": 0,
+    "skipped": 5,
+    "clicked": 0,
+    "replied": 5,
+    "verified": 15,
+    "not_on_wa": 5,
+    "unchecked": 0,
+    "opted_in": 0,
+    "opted_out": 1
+  },
+  "firstRow": {
+    "phone": "9876500001",
+    "name": "Priya",
+    "discount": "20%",
+    "valid_till": "31 Dec"
+  }
+}

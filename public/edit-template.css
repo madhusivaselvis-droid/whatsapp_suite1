@@ -1,0 +1,59 @@
+dialog.et-dialog {
+  border: 1px solid var(--line, #e2e8f0);
+  border-radius: 14px;
+  padding: 0;
+  margin: auto;
+  width: min(640px, calc(100dvw - 24px));
+  max-block-size: min(90dvh, 780px);
+  background: var(--card, #fff);
+  color: var(--text, #1d2329);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.25);
+  overflow: auto;
+}
+dialog.et-dialog:modal {
+  overscroll-behavior: contain;
+}
+dialog.et-dialog::backdrop {
+  background: rgba(15, 23, 42, 0.52);
+  backdrop-filter: blur(3px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+dialog.et-dialog[open] {
+  display: block;
+}
+.et-modal-body {
+  padding: 22px 24px;
+}
+.et-modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.et-modal-head h1 {
+  font-size: 19px;
+  margin: 0;
+}
+.et-close-btn {
+  min-width: 34px;
+  min-height: 34px;
+  padding: 4px 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.et-btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  dialog.et-dialog[open] {
+    animation: etFadeIn 0.16s ease-out;
+  }
+  @keyframes etFadeIn {
+    from { opacity: 0; transform: translateY(6px) scale(0.985); }
+    to { opacity: 1; transform: none; }
+  }
+}

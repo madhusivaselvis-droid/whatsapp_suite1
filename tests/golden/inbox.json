@@ -1,0 +1,67 @@
+[
+  {
+    "id": 5,
+    "wamid": "wamid.GOLDEN_STOP_919876500001",
+    "phone": "919876500001",
+    "profile_name": "Priya",
+    "type": "text",
+    "text": "STOP",
+    "payload": null,
+    "context_wamid": null,
+    "campaign_id": 1,
+    "received_at": 1796903482000,
+    "campaign_name": "Golden Demo Campaign"
+  },
+  {
+    "id": 4,
+    "wamid": "wamid.DEMOIN_547394d1c412d06e",
+    "phone": "919876500017",
+    "profile_name": "Demo user",
+    "type": "text",
+    "text": "Price?",
+    "payload": null,
+    "context_wamid": "wamid.DEMO_45a82ad11bba30de1a10",
+    "campaign_id": 1,
+    "received_at": 1796903480000,
+    "campaign_name": "Golden Demo Campaign"
+  },
+  {
+    "id": 3,
+    "wamid": "wamid.DEMOIN_cce5d8648476091b",
+    "phone": "919876500015",
+    "profile_name": "Demo user",
+    "type": "button",
+    "text": "Interested",
+    "payload": "QR_1",
+    "context_wamid": "wamid.DEMO_fa385802189097d1bacf",
+    "campaign_id": 1,
+    "received_at": 1796903475000,
+    "campaign_name": "Golden Demo Campaign"
+  },
+  {
+    "id": 2,
+    "wamid": "wamid.DEMOIN_3e0a96604d55c083",
+    "phone": "919876500008",
+    "profile_name": "Demo user",
+    "type": "text",
+    "text": "Please share more details",
+    "payload": null,
+    "context_wamid": "wamid.DEMO_d427134a38c9393bbfe4",
+    "campaign_id": 1,
+    "received_at": 1796903474000,
+    "campaign_name": "Golden Demo Campaign"
+  },
+  {
+    "id": 1,
+    "wamid": "wamid.DEMOIN_c6c07b4f98ad5ae9",
+    "phone": "919876500006",
+    "profile_name": "Demo user",
+    "type": "text",
+    "text": "Please share more details",
+    "payload": null,
+    "context_wamid": "wamid.DEMO_29fc10f78e153dea17d6",
+    "campaign_id": 1,
+    "received_at": 1796903473000,
+    "campaign_name": "Golden Demo Campaign"
+  }
+]

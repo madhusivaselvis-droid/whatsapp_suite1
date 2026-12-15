@@ -1,0 +1,106 @@
+[
+  {
+    "name": "festive_offer",
+    "language": "en",
+    "status": "APPROVED",
+    "category": "MARKETING",
+    "parameter_format": "POSITIONAL",
+    "components": [
+      {
+        "type": "HEADER",
+        "format": "IMAGE"
+      },
+      {
+        "type": "BODY",
+        "text": "Hi {{1}}, our festive sale is live! 🎉\nGet *{{2}} off* on all services until {{3}}."
+      },
+      {
+        "type": "FOOTER",
+        "text": "Reply STOP to unsubscribe"
+      },
+      {
+        "type": "BUTTONS",
+        "buttons": [
+          {
+            "type": "URL",
+            "text": "View offer",
+            "url": "https://example.com/r/{{1}}"
+          },
+          {
+            "type": "QUICK_REPLY",
+            "text": "Interested"
+          }
+        ]
+      }
+    ],
+    "kind": "image",
+    "exampleUploads": {},
+    "columns": {},
+    "samples": {},
+    "fields": [
+      {
+        "key": "header:media",
+        "comp": "header",
+        "media": "image",
+        "label": "Header image"
+      },
+      {
+        "key": "body:1",
+        "comp": "body",
+        "param": "1",
+        "label": "Message {{1}}"
+      },
+      {
+        "key": "body:2",
+        "comp": "body",
+        "param": "2",
+        "label": "Message {{2}}"
+      },
+      {
+        "key": "body:3",
+        "comp": "body",
+        "param": "3",
+        "label": "Message {{3}}"
+      },
+      {
+        "key": "button:0",
+        "comp": "button",
+        "index": 0,
+        "url": "https://example.com/r/{{1}}",
+        "label": "Button \"View offer\" link ending",
+        "trackable": true
+      }
+    ]
+  },
+  {
+    "name": "order_update",
+    "language": "en",
+    "status": "APPROVED",
+    "category": "UTILITY",
+    "parameter_format": "NAMED",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hello {{customer_name}}, your order {{order_id}} has been shipped and will arrive soon."
+      }
+    ],
+    "kind": "text",
+    "exampleUploads": {},
+    "columns": {},
+    "samples": {},
+    "fields": [
+      {
+        "key": "body:customer_name",
+        "comp": "body",
+        "param": "customer_name",
+        "label": "Message {{customer_name}}"
+      },
+      {
+        "key": "body:order_id",
+        "comp": "body",
+        "param": "order_id",
+        "label": "Message {{order_id}}"
+      }
+    ]
+  }
+]

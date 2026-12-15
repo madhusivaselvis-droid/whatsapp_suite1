@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f0f2f5; color: #1d2939; }
+.pp { max-width: 440px; margin: 40px auto; background: #fff; border-radius: 14px; padding: 28px 24px; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+.pp-brand { font-weight: 700; color: #128c7e; margin-bottom: 14px; }
+h1 { font-size: 22px; margin: 0 0 12px; }
+p { line-height: 1.5; }
+.pp-btn { display: block; width: 100%; padding: 13px; border: 0; border-radius: 10px; background: #25d366; color: #fff; font-size: 16px; font-weight: 600; cursor: pointer; margin-top: 14px; }
+.pp-btn.pp-secondary { background: #e4e7ec; color: #1d2939; }
+.pp-note { color: #667085; font-size: 13px; }
+.pp-form label { display: block; font-weight: 600; font-size: 14px; margin-top: 12px; }
+.pp-form input:not([type=checkbox]) { display: block; width: 100%; padding: 11px; border: 1px solid #d0d5dd; border-radius: 8px; font-size: 16px; margin-top: 5px; }
+.pp-check { display: flex !important; gap: 8px; font-weight: 400 !important; line-height: 1.4; }
+.pp-check input { margin-top: 3px; }

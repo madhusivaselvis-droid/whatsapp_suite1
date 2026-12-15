@@ -1,0 +1,25 @@
+{
+  "mode": "simulate",
+  "conn": "off",
+  "qr": null,
+  "me": null,
+  "connError": null,
+  "queue": 0,
+  "phase": null,
+  "nextAt": null,
+  "now": 1796903482349,
+  "lastError": null,
+  "usedToday": 20,
+  "usedHour": 20,
+  "limits": {
+    "mode": "simulate",
+    "minDelay": 8000,
+    "maxDelay": 15000,
+    "batch": 25,
+    "breakMin": 180000,
+    "breakMax": 300000,
+    "hourly": 100,
+    "daily": 300,
+    "freshDays": 30
+  }
+}

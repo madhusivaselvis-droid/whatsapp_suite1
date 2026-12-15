@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "name": "Golden Demo Campaign",
+    "template_name": "festive_offer",
+    "template_lang": "en",
+    "click_url": "https://example.com/offer",
+    "send_rate": 50,
+    "require_verified": 1,
+    "require_optin": 1,
+    "status": "finished",
+    "info": null,
+    "last_error": null,
+    "demo": 1,
+    "created_at": 1796903459185,
+    "started_at": 1796903459218,
+    "finished_at": 1796903467736,
+    "counts": {
+      "total": 20,
+      "sent": 15,
+      "delivered": 15,
+      "read": 15,
+      "failed": 0,
+      "queued": 0,
+      "skipped": 5,
+      "clicked": 0,
+      "replied": 5,
+      "verified": 15,
+      "not_on_wa": 5,
+      "unchecked": 0,
+      "opted_in": 0,
+      "opted_out": 1
+    }
+  }
+]
