@@ -10,16 +10,35 @@ export const DATA_DIR = path.join(__dirname, 'data');
 export const UPLOAD_DIR = path.join(DATA_DIR, 'uploads');
 fs.mkdirSync(UPLOAD_DIR, { recursive: true });
 
+
+const databaseUrl = process.env.DATABASE_URL;
+
+const dbConfig = databaseUrl
+  ? (() => {
+      const url = new URL(databaseUrl);
+
+      return {
+        host: url.hostname,
+        port: Number(url.port || 3306),
+        user: decodeURIComponent(url.username),
+        password: decodeURIComponent(url.password),
+        database: decodeURIComponent(url.pathname.replace(/^\//, '')),
+      };
+    })()
+  : {
+      // Local development fallback
+      host: process.env.DB_HOST || '127.0.0.1',
+      port: Number(process.env.DB_PORT || 3306),
+      user: process.env.DB_USER,
+      password: process.env.DB_PASSWORD,
+      database: process.env.DB_NAME,
+    };
+
 export const pool = mysql.createPool({
-  host: process.env.DB_HOST || '127.0.0.1',
-  port: Number(process.env.DB_PORT || 3306),
-  user: process.env.DB_USER,
-  password: process.env.DB_PASSWORD,
-  database: process.env.DB_NAME,
+  ...dbConfig,
   connectionLimit: Number(process.env.DB_CONNECTION_LIMIT || 10),
   waitForConnections: true,
   charset: 'utf8mb4',
-  allowPublicKeyRetrieval: true,
   supportBigNumbers: true,
   bigNumberStrings: false,
   decimalNumbers: true,
