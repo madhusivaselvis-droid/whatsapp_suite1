@@ -833,6 +833,14 @@ await checker.applyMode();
 
 const demoStartup = await isDemo();
 const checkerModeStartup = (await getSettings()).checkerMode;
+
+console.log("=== RAILWAY NETWORK DIAGNOSTICS ===");
+console.log("PORT:", PORT);
+console.log("HOST:", HOST);
+console.log("process.env.PORT:", process.env.PORT);
+console.log("process.env.HOST:", process.env.HOST || "Not configured");
+console.log("===================================");
+
 app.listen(PORT, HOST, () => {
-  console.log(`WhatsApp Marketing Suite running at http://${HOST === '0.0.0.0' ? 'localhost' : HOST}:${PORT}  (campaigns: ${demoStartup ? 'DEMO' : 'LIVE'}, number check: ${checkerModeStartup})`);
+  console.log(`WhatsApp Marketing Suite running on ${HOST}:${PORT}`);
 });
